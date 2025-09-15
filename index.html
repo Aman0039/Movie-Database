@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Database</title>
+    <link rel="stylesheet" href="interface.css">
+</head>
+
+<body onload="fetchData()">
+    <header>
+        <div id="welcome-img">
+            <img src="https://cdn.sanity.io/images/qyzm5ged/production/ff82f8398dab31d548f8287de6aa2ffd8ae0b6fb-2132x1200.jpg/Thumbnail-v1.jpg?fm=webp"
+                alt="welcome">
+        </div>
+        <h1>MOVIE DATABASE </h1>
+        <span id="feature-intro">
+            <p><b>Feature :</b> You an access movies list and also able to add movie in the list.</p>
+        </span>
+    </header>
+    <!-- Adding Movies Form -->
+    <br>
+    <h2><u>Add Movie</u></h2>
+    <div id="form" onmouseover="mouseOver()" onmouseout="mouseOut()">
+        Movie Title : <input type="text" id="movie-title" placeholder="Movie Title">
+        Year :<input type="number" id="year" placeholder="Year">
+        Gener :<input type="text" id="gener" placeholder="Gener">
+        <br>
+        Image URL :<input type="url" id="img-url" placeholder="URL">
+
+        <button id="add-btn" onclick='addMovie()'> Add </button>
+    </div>
+
+    <h3>Movie's List</h3>
+    <div id="movie-list"></div>
+    <footer>
+        <hr>
+        <b style="display: flex; justify-content: space-around;">Aman</b>
+        <br>
+        <i>@copywrite 2025</i>
+        <p>Thanks, for visit the website.</p>
+    </footer>
+</body>
+
+</html>
+<script src="movie.js"></script>
